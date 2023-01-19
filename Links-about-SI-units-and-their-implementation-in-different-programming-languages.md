@@ -1,4 +1,4 @@
-# Theory/general
+# General
 1. Wikipedia. [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units)
 2. Martin Fowler. [When to Make a Type](https://martinfowler.com/ieeeSoftware/whenType.pdf)
 3. DZone [Designing Bulletproof Code](https://dzone.com/articles/designing-a-bulletproof-code)
